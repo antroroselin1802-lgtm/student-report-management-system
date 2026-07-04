@@ -1,0 +1,24 @@
+========== STUDENT REPORT ==========
+
+Total Students: 4
+
+ID     : 1
+Name   : Roselin
+Age    : 22
+Course : ME
+-----------------------------
+ID     : 3
+Name   : John
+Age    : 22
+Course : B.Com
+-----------------------------
+ID     : 4
+Name   : Antro
+Age    : 21
+Course : BCA
+-----------------------------
+ID     : 4
+Name   : Afreena
+Age    : 20
+Course : Be
+-----------------------------
